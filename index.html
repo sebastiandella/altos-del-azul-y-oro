@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+   
+    <title>Altos del Azul y Oro</title>
+    <link rel="icon" href="/Nueva carpeta (2)/logo boca casa.jfif">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo-container"> 
+            <img src="/Nueva carpeta (2)/logo boca casa.jfif" alt="logo" class="logo-img" width="50" height="50" >
+         <span class="nombre-marca">ALTOS DEL AZUL Y ORO</span>   
+        </div>
+<ul class="nav-links">
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#Propiedades">Propiedades</a></li>
+<li><a href="#Contacto">Contacto</a></li>
+</ul>
+        </nav>
+</header>
+
+<main>
+<section id="hero">
+<h1>Encontra tu casa soñada</h1>
+<p>Las mejores propiedades en un lugar unico, solo para hinchas de Boca Juniors.</p>
+<button class="cta-button">Propiedades disponibles</button>
+</section>
+
+<section id="propiedades">
+<H2>Duplexs Disponibles</H2>
+<div class="propiedades-grid">
+<div class="propiedades-card">
+<img src="/casa boca 1.png" alt="Casa moderna con piscina">
+<h3>Sector Martin Palermo</h3>
+<p class="precio">355.000usd</p>
+<p class="descripcion">Una propiedad moderna de lujo totalmente teñida de azul y oro, con el escudo de Boca en la fachada. El sueño de cualquier hincha.</p>
+<button>Ver Detalles</button>
+</div>
+
+<div class="propiedades-card">
+<img src="/casa boca 2.png" alt="">
+<h3>Sector La numero 12</h3>
+<p class="precio"> 290.000usd</p>
+<p class="descripcion">Hermosa casa ideal para la familia xeneize, en busqueda de agrandar este sentimiento. Casa ideal.</p>
+<button>Ver Detalles</button>
+
+
+<div class="propiedades-card">
+<img src="/casa boca 3.png" alt="">
+<h3>Sector Maradona</h3>
+<p class="precio">422.000 usd</p>
+<p class="descripcion">Es una casa moderna de dos plantas con pileta, al mejor estilo que un hincha de Boca merece.</p>
+<button>Ver Detalles</button>
+
+
+
+
+</div>
+
+</div>
+
+</section>
+<section id="contacto">
+<h2>Contacto</h2>
+<form>
+
+<label for=Nombre></label>
+<input type="text" placeholder="Nombre" required>
+
+<label for="email"></label>
+<input type="email" placeholder="email" required>
+
+<label for="teléfono"></label>
+<input type="tel" placeholder="teléfono" required>
+
+<div class="campo-grupo"> </div>
+
+<label for="Motivo">Motivo de Contacto</label>
+<select id="Motivo" required>
+<option value="" disabled selected>Selecciona una opción</option>
+<option value="Venta">Venta</option>
+<option value="Alquiler">Alquiler</option>
+<option value="Compra">Compra</option>
+<option value="consulta">Consulta</option>
+</select>
+<div class="campo-grupo">
+<p>¿Que tipo de propiedad le interesa?</p>
+
+<input type="radio" id="casa" name="propiedad" required>
+<label for="casa">Casa</label>
+
+<input type="radio" id="departamento" name="propiedad">
+<label for="departamento">Departamento</label>
+
+<input type="radio" id="terreno" name="propiedad">
+<label for="terreno">Terreno</label>
+</div>
+
+<br><br>
+<div class="campo-grupo"></div>
+<label for="comentarios">Comentarios</label>
+<textarea id="Comentarios" name="comentarios" placeholder="Escriba su comentario" rows="5" required></textarea>
+</div>
+
+<br><br>
+<button type="submit">Enviar</button>
+<button type="reset">limpiar</button>
+</form>
+
+
+</section>
+
+</main>
+<footer>
+  <p>&copy; 2026 Altos de Azul y Oro, Todos los derechos reservados.</p>
+  <div class="redes-sociales">
+    <a href="https://wa.me/5491168589666" target="_blank" aria-label="WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+    </a>
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+  </div>
+</footer>
+
+</body>
+</html>
